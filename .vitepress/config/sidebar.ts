@@ -41,8 +41,26 @@ export const sidebar: DefaultTheme.Sidebar = {
         { text: 'HTML 基础', link: '/frontend/html-basics' },
         { text: 'CSS 布局', link: '/frontend/css-layout' },
         { text: 'JavaScript 核心知识', link: '/frontend/javascript-core' },
-        { text: 'TypeScript 基础', link: '/frontend/typescript-basics' },
-        { text: 'Vue 3 基础', link: '/frontend/vue3-basics' }
+        { text: 'TypeScript 基础', link: '/frontend/typescript-basics' }
+      ]
+    },
+    {
+      text: 'Vue 3',
+      items: [
+        { text: 'Vue 3 基础', link: '/frontend/vue3-basics' },
+        { text: '响应式原理', link: '/frontend/vue3-reactivity' },
+        { text: '组件通信与插槽', link: '/frontend/vue3-components' },
+        { text: 'Pinia 状态管理', link: '/frontend/pinia' }
+      ]
+    },
+    {
+      text: 'React',
+      items: [
+        { text: 'React 基础与 JSX', link: '/frontend/react-basics' },
+        { text: 'React Hooks 核心', link: '/frontend/react-hooks' },
+        { text: 'React 状态管理', link: '/frontend/react-state' },
+        { text: 'React Router 路由实践', link: '/frontend/react-router' },
+        { text: 'React 与 Vue 3 对比', link: '/frontend/react-vs-vue' }
       ]
     }
   ],
@@ -60,7 +78,10 @@ export const sidebar: DefaultTheme.Sidebar = {
         { text: 'Git 常用命令', link: '/tools/git-commands' },
         { text: 'Git 分支管理', link: '/tools/git-branching' },
         { text: 'Git 冲突解决', link: '/tools/git-conflicts' },
-        { text: 'GitHub 工作流', link: '/tools/github-workflow' }
+        { text: 'GitHub 工作流', link: '/tools/github-workflow' },
+        { text: 'Git Rebase 深入', link: '/tools/git-rebase' },
+        { text: 'Git 高级技巧', link: '/tools/git-advanced' },
+        { text: 'Git 内部原理', link: '/tools/git-internals' }
       ]
     }
   ],
@@ -72,6 +93,30 @@ export const sidebar: DefaultTheme.Sidebar = {
         { text: 'HTTP 基础', link: '/computer-science/http-basics' },
         { text: 'TCP/IP 基础', link: '/computer-science/tcp-ip-basics' },
         { text: '数据结构与算法入门', link: '/computer-science/dsa-intro' }
+      ]
+    },
+    {
+      text: '数据库',
+      items: [
+        { text: '数据库基础概念', link: '/computer-science/database-basics' },
+        { text: 'SQL 基础', link: '/computer-science/sql-basics' },
+        { text: '数据库索引原理', link: '/computer-science/database-index' },
+        { text: '数据库事务', link: '/computer-science/database-transaction' },
+        { text: 'MySQL 实战要点', link: '/computer-science/mysql-practice' }
+      ]
+    }
+  ],
+  '/ai/': [
+    {
+      text: 'AI',
+      items: [
+        { text: 'AI 专题总览', link: '/ai/' },
+        { text: 'AI 编程工具全景', link: '/ai/tools-overview' },
+        { text: 'Codex CLI 实战', link: '/ai/codex-cli' },
+        { text: 'Claude Code 实战', link: '/ai/claude-code' },
+        { text: '提示词工程', link: '/ai/prompt-engineering' },
+        { text: 'MCP 协议入门', link: '/ai/mcp-basics' },
+        { text: 'AI 辅助开发工作流', link: '/ai/workflow' }
       ]
     }
   ],
@@ -103,6 +148,9 @@ export const sidebar: DefaultTheme.Sidebar = {
         { text: 'PHP 学习路线', link: '/roadmaps/php' },
         { text: '前端学习路线', link: '/roadmaps/frontend' },
         { text: 'Vue 3 系统学习', link: '/roadmaps/vue3' },
+        { text: 'React 学习路线', link: '/roadmaps/react' },
+        { text: '数据库学习路线', link: '/roadmaps/database' },
+        { text: 'AI 工具学习路线', link: '/roadmaps/ai' },
         { text: '工程实践路线', link: '/roadmaps/engineering' },
         { text: '计算机基础学习路线', link: '/roadmaps/computer-science' }
       ]

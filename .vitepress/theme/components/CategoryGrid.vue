@@ -16,7 +16,8 @@ const categories: Category[] = [
   { no: '05', name: 'Tools', desc: 'Git、GitHub、IDE 与效率工具链', link: '/hedgehog-dev-notes/tools/', glyph: 'TL' },
   { no: '06', name: 'Computer Science', desc: '数据结构、算法、网络与操作系统', link: '/hedgehog-dev-notes/computer-science/', glyph: 'CS' },
   { no: '07', name: 'Engineering', desc: 'Linux、Docker、Nginx、部署与架构', link: '/hedgehog-dev-notes/engineering/', glyph: 'EN' },
-  { no: '08', name: 'Projects', desc: '项目实战、踩坑记录与可复用方案', link: '/hedgehog-dev-notes/projects/', glyph: 'PR' }
+  { no: '08', name: 'Projects', desc: '项目实战、踩坑记录与可复用方案', link: '/hedgehog-dev-notes/projects/', glyph: 'PR' },
+  { no: '09', name: 'AI', desc: 'AI 编程工具、提示词工程与 MCP 实践', link: '/hedgehog-dev-notes/ai/', glyph: 'AI' }
 ]
 </script>
 
@@ -75,7 +76,7 @@ const categories: Category[] = [
   margin: 0 auto;
   padding: 0 24px;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--hh-line);
   border-left: 1px solid var(--hh-line);
 }

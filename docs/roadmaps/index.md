@@ -15,6 +15,9 @@ description: 系统化技术学习路径总览：Go、PHP、前端、Vue、工�
 | [PHP 学习路线](/roadmaps/php) | 业务后端 / 存量系统 | 7 | → |
 | [前端学习路线](/roadmaps/frontend) | Web 前端体系 | 7 | → |
 | [Vue 3 系统学习](/roadmaps/vue3) | 框架深耕 | 6 | → |
+| [React 学习路线](/roadmaps/react) | 前端另一主流框架 | 7 | → |
+| [数据库学习路线](/roadmaps/database) | SQL 到性能排查 | 7 | → |
+| [AI 工具学习路线](/roadmaps/ai) | AI 编程协作能力 | 5 | → |
 | [工程实践路线](/roadmaps/engineering) | 服务器侧基本功 | 6 | → |
 | [计算机基础路线](/roadmaps/computer-science) | 长期地基 | 6 | → |
 

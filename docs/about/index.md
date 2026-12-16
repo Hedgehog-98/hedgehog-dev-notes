@@ -22,11 +22,12 @@ description: Hedgehog Dev Notes 的定位、理念、技术架构与维护方式
 | 分类 | 覆盖 |
 | :--- | :--- |
 | Go / PHP | 后端语言与生态 |
-| Frontend / H5 | Web 前端与移动端 |
+| Frontend / H5 | Web 前端（Vue 3 / React）与移动端 |
 | Tools | Git、GitHub、IDE、效率工具 |
-| Computer Science | 数据结构、算法、网络、系统 |
+| Computer Science | 数据结构、算法、网络、系统、数据库 |
 | Engineering | Linux、Docker、Nginx、部署 |
 | Projects | 项目实战与复盘 |
+| AI | AI 编程工具、提示词工程、MCP 与工作流 |
 | Roadmaps | 系统化学习路线 |
 
 ## 内容原则

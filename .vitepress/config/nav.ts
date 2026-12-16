@@ -13,7 +13,8 @@ export const nav: DefaultTheme.NavItem[] = [
       { text: 'Tools', link: '/tools/' },
       { text: 'Computer Science', link: '/computer-science/' },
       { text: 'Engineering', link: '/engineering/' },
-      { text: 'Projects', link: '/projects/' }
+      { text: 'Projects', link: '/projects/' },
+      { text: 'AI', link: '/ai/' }
     ]
   },
   { text: '学习路线', link: '/roadmaps/', activeMatch: '/roadmaps/' },

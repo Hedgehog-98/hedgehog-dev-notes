@@ -5,7 +5,7 @@ description: Hedgehog Dev Notes 的全部技术分类入口，按领域组织知
 
 # 技术领域总览
 
-知识库按 **10 个一级分类** 组织：8 个技术领域 + 学习路线 + 关于。每个分类下按主题整理文章，持续积累、长期维护。
+知识库按 **11 个一级分类** 组织：9 个技术领域（含 AI）+ 学习路线 + 关于。每个分类下按主题整理文章，持续积累、长期维护。
 
 | # | 分类 | 内容范围 | 入口 |
 | :-- | :--- | :--- | :--- |
@@ -17,8 +17,9 @@ description: Hedgehog Dev Notes 的全部技术分类入口，按领域组织知
 | 06 | Computer Science | 数据结构、算法、计算机网络、操作系统、数据库基础 | [进入](/computer-science/) |
 | 07 | Engineering | Linux、Docker、Nginx、部署、CI/CD、架构、性能、安全 | [进入](/engineering/) |
 | 08 | Projects | 项目实战、技术选型、问题排查、项目复盘、可复用方案 | [进入](/projects/) |
-| 09 | Roadmaps | Go / PHP / 前端 / Vue / 工程实践 / 计算机基础学习路线 | [进入](/roadmaps/) |
-| 10 | About | 项目介绍、知识库理念、内容维护说明、技术架构 | [进入](/about/) |
+| 09 | AI | AI 编程工具、Codex CLI、Claude Code、提示词工程、MCP | [进入](/ai/) |
+| 10 | Roadmaps | Go / PHP / 前端 / Vue / React / 数据库 / AI / 工程实践学习路线 | [进入](/roadmaps/) |
+| 11 | About | 项目介绍、知识库理念、内容维护说明、技术架构 | [进入](/about/) |
 
 ## 内容原则
 

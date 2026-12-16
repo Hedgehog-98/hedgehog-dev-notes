@@ -31,6 +31,24 @@ const paths: Path[] = [
     desc: '服务器侧基本功：从命令行到容器化部署。',
     steps: ['Linux 命令', '权限与进程', 'Docker 基础', 'Compose', 'Nginx'],
     link: '/hedgehog-dev-notes/roadmaps/engineering'
+  },
+  {
+    name: 'React 系统学习',
+    desc: '从 JSX 到 Hooks、状态管理与路由的完整路径。',
+    steps: ['JSX 基础', 'Hooks 核心', '状态管理', '路由实践', '框架对比'],
+    link: '/hedgehog-dev-notes/roadmaps/react'
+  },
+  {
+    name: '数据库进阶',
+    desc: '从 SQL 到索引、事务与线上性能排查。',
+    steps: ['基础概念', 'SQL 基础', '索引原理', '事务 MVCC', 'MySQL 实战'],
+    link: '/hedgehog-dev-notes/roadmaps/database'
+  },
+  {
+    name: 'AI 工具工作流',
+    desc: '把 AI 从问答工具变成可靠的开发协作伙伴。',
+    steps: ['工具选型', '提示词工程', 'Agent 实战', '工作流', 'MCP'],
+    link: '/hedgehog-dev-notes/roadmaps/ai'
   }
 ]
 </script>

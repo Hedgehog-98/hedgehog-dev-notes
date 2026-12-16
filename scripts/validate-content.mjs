@@ -13,7 +13,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', 'docs')
 
 const CATEGORIES = new Set([
   'Go', 'PHP', 'Frontend', 'H5', 'Tools', 'Computer Science',
-  'Engineering', 'Projects', 'Roadmaps'
+  'Engineering', 'Projects', 'Roadmaps', 'AI'
 ])
 const TYPES = new Set(['concept', 'tutorial', 'troubleshooting', 'project'])
 const LEVELS = new Set(['beginner', 'intermediate', 'advanced'])
