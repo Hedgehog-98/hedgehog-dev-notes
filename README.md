@@ -7,7 +7,10 @@
 
 ## 在线访问
 
-`https://hedgehog-98.github.io/hedgehog-dev-notes/`（首次部署后生效）
+**https://hedgehog-98.github.io/hedgehog-dev-notes/** ✅ 已上线
+
+仓库：https://github.com/hedgehog-98/hedgehog-dev-notes
+main 分支推送后由 GitHub Actions 自动构建并部署至 GitHub Pages。
 
 ## 快速开始
 
