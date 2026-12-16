@@ -45,7 +45,8 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/.vitepress/dist
+          # VitePress 1.6 配置在项目根 .vitepress/ 时，产物输出到此目录
+          path: .vitepress/dist
 
   deploy:
     environment:
