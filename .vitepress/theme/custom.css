@@ -1,0 +1,184 @@
+/**
+ * Hedgehog Dev Notes — 品牌设计变量与全局覆盖
+ * 规范依据：V1.0 规划文档 3.2 品牌配色 / 3.3 字体 / Editorial × Swiss Grid × Minimal
+ *
+ * 深浅色均通过 VitePress 的 .dark class 切换，变量成对定义。
+ */
+
+:root {
+  /* ---- 品牌色板（浅色） ---- */
+  --hh-page-bg: #f7f6f2; /* 页面背景 */
+  --hh-content-bg: #ffffff; /* 内容背景 */
+  --hh-text: #20201e; /* 主文字 */
+  --hh-text-2: #77766f; /* 次级文字 */
+  --hh-line: #e5e2da; /* 分割线 */
+  --hh-accent: #e66a3d; /* 品牌强调橙 */
+  --hh-accent-soft: rgba(230, 106, 61, 0.1); /* 强调色弱背景 */
+  --hh-dark-bg: #20201e; /* 深色背景（按钮/代码块基底） */
+
+  /* ---- 映射到 VitePress 默认主题变量 ---- */
+  --vp-c-bg: var(--hh-page-bg);
+  --vp-c-bg-alt: var(--hh-page-bg);
+  --vp-c-bg-soft: var(--hh-content-bg);
+  --vp-c-bg-elv: var(--hh-content-bg);
+
+  --vp-c-text-1: var(--hh-text);
+  --vp-c-text-2: var(--hh-text-2);
+  --vp-c-text-3: var(--hh-text-2);
+
+  --vp-c-divider: var(--hh-line);
+  --vp-c-gutter: var(--hh-line);
+
+  --vp-c-brand-1: var(--hh-accent);
+  --vp-c-brand-2: #d95a2e;
+  --vp-c-brand-3: var(--hh-accent);
+  --vp-c-brand-soft: var(--hh-accent-soft);
+
+  --vp-c-sponsor: var(--hh-accent);
+
+  /* ---- 字体（3.3 字体规范） ---- */
+  --vp-font-family-base:
+    'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Source Han Sans SC',
+    'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Consolas',
+    monospace;
+
+  /* ---- 编辑杂志感衬线标题 ---- */
+  --hh-font-serif: 'Georgia', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC',
+    serif;
+
+  /* ---- 布局 ---- */
+  --vp-sidebar-bg-color: var(--hh-page-bg);
+  --vp-nav-bg-color: var(--hh-page-bg);
+  --vp-c-border: var(--hh-line);
+
+  --vp-custom-block-tip-border: transparent;
+  --vp-custom-block-tip-text: var(--hh-text);
+  --vp-custom-block-tip-bg: var(--hh-accent-soft);
+  --vp-custom-block-tip-code-bg: var(--hh-accent-soft);
+}
+
+/* ---- 深色模式（基于品牌深墨色，而不是纯黑） ---- */
+.dark {
+  --hh-page-bg: #20201e;
+  --hh-content-bg: #2a2925;
+  --hh-text: #f4f1ea; /* 深色模式文字（文档 3.2） */
+  --hh-text-2: #a8a69c;
+  --hh-line: #3d3b35;
+  --hh-accent: #ee7f52; /* 深色下略提亮，保证对比度 */
+  --hh-accent-soft: rgba(238, 127, 82, 0.14);
+
+  --vp-c-bg: var(--hh-page-bg);
+  --vp-c-bg-alt: var(--hh-page-bg);
+  --vp-c-bg-soft: var(--hh-content-bg);
+  --vp-c-bg-elv: var(--hh-content-bg);
+  --vp-c-text-1: var(--hh-text);
+  --vp-c-text-2: var(--hh-text-2);
+  --vp-c-text-3: var(--hh-text-2);
+  --vp-c-divider: var(--hh-line);
+  --vp-c-border: var(--hh-line);
+  --vp-sidebar-bg-color: var(--hh-page-bg);
+  --vp-nav-bg-color: var(--hh-page-bg);
+
+  --vp-code-block-bg: #2a2925;
+}
+
+/* ================= 基础排版微调 ================= */
+
+html {
+  background: var(--hh-page-bg);
+}
+
+body {
+  font-family: var(--vp-font-family-base);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 标题使用衬线体，编辑杂志感 */
+.vp-doc h1,
+.vp-doc h2 {
+  font-family: var(--hh-font-serif);
+  letter-spacing: -0.01em;
+}
+
+.vp-doc h1 {
+  font-size: 2rem;
+  border-top: none;
+  padding-top: 0;
+}
+
+/* 代码块：深墨色底、 JetBrains Mono、细边框 */
+.vp-doc div[class*='language-'] {
+  background: var(--hh-dark-bg);
+  border: 1px solid var(--hh-line);
+  border-radius: 0;
+}
+
+.dark .vp-doc div[class*='language-'] {
+  background: #171614;
+}
+
+/* 链接下划线偏移，编辑感 */
+.vp-doc a {
+  text-decoration-color: var(--hh-accent-soft);
+  text-underline-offset: 3px;
+}
+
+/* 表格：细线、无花哨 */
+.vp-doc th,
+.vp-doc td {
+  border-color: var(--hh-line);
+}
+
+/* 首页隐藏默认文档容器限制，让自定义区块全宽 */
+.VPHome .vp-doc {
+  max-width: none;
+}
+
+/* ================= 动效基础设施（第八节规范） ================= */
+/* 只用 transform + opacity；respect prefers-reduced-motion */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes hh-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hh-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+/* 首屏依次出现：标题 0ms / 副标题 120ms / 描述 240ms / CTA 360ms */
+.hh-anim-1 {
+  animation: hh-fade-up 0.7s ease-out both;
+}
+.hh-anim-2 {
+  animation: hh-fade-up 0.7s ease-out 0.12s both;
+}
+.hh-anim-3 {
+  animation: hh-fade-up 0.7s ease-out 0.24s both;
+}
+.hh-anim-4 {
+  animation: hh-fade-up 0.7s ease-out 0.36s both;
+}

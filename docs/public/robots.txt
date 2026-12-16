@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hedgehog-98.github.io/hedgehog-dev-notes/sitemap.xml

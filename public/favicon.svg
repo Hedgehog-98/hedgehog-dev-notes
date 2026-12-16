@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- favicon：小尺寸简化版，保留背刺节奏 + 橙眼点 -->
+  <g fill="#E66A3D">
+    <polygon points="12,24 7,17 14,19" />
+    <polygon points="18,17 15,8 22,14" />
+    <polygon points="26,14 28,5 30,14" />
+    <polygon points="33,17 40,10 37,20" />
+  </g>
+  <path d="M10 30 a16 16 0 0 1 32 0 Z" fill="#20201E"/>
+  <path d="M10 30 a16 16 0 0 1 32 0 l-10 0 a9 9 0 0 0 -9 -9 l-13 0 Z" fill="#F7F6F2"/>
+  <circle cx="41" cy="30" r="2.2" fill="#20201E"/>
+  <circle cx="31" cy="25" r="1.8" fill="#E66A3D"/>
+</svg>

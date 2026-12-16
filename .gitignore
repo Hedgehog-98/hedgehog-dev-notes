@@ -1,0 +1,9 @@
+node_modules
+# VitePress 1.6：配置在项目根 .vitepress/ 时，产物/缓存也在此目录
+.vitepress/dist
+.vitepress/cache
+.vitepress/.temp
+docs/.vitepress/dist
+docs/.vitepress/cache
+.DS_Store
+*.log

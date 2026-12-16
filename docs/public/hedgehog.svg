@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Hedgehog Dev Notes 刺猬 Logo">
+  <!-- 几何极简刺猬：侧脸 + 有序背刺。暖橙 #E66A3D + 深墨 #20201E，无渐变无阴影 -->
+  <!-- 背刺：沿背部弧线规律排列的三角刺 -->
+  <g fill="#E66A3D">
+    <polygon points="14,34 8,26 16,28" />
+    <polygon points="20,26 15,15 24,22" />
+    <polygon points="28,21 27,9 33,19" />
+    <polygon points="36,20 40,8 41,20" />
+    <polygon points="43,23 50,13 47,26" />
+    <polygon points="48,28 57,22 52,34" />
+  </g>
+  <!-- 身体：几何半圆壳 -->
+  <path d="M12 40 a22 22 0 0 1 44 0 Z" fill="#20201E"/>
+  <!-- 脸部：纸白负空间切出侧脸 -->
+  <path d="M12 40 a22 22 0 0 1 44 0 l-14 0 a12 12 0 0 0 -12 -12 l-18 0 Z" fill="#F7F6F2"/>
+  <!-- 鼻头 -->
+  <circle cx="56" cy="40" r="3" fill="#20201E"/>
+  <!-- 眼点：品牌橙 -->
+  <circle cx="42" cy="34" r="2.4" fill="#E66A3D"/>
+  <!-- 底部基线 -->
+  <rect x="12" y="46" width="44" height="2.5" rx="1.25" fill="#20201E"/>
+</svg>
