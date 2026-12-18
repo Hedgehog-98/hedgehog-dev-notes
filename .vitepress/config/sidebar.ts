@@ -127,6 +127,7 @@ export const sidebar: DefaultTheme.Sidebar = {
         { text: '工程实践专题总览', link: '/engineering/' },
         { text: 'Linux 常用命令', link: '/engineering/linux-commands' },
         { text: 'Linux 权限与进程', link: '/engineering/linux-permission-process' },
+        { text: 'Bash 脚本编程', link: '/engineering/bash-scripting' },
         { text: 'Docker 基础', link: '/engineering/docker-basics' },
         { text: 'Docker Compose', link: '/engineering/docker-compose' },
         { text: 'Nginx 反向代理', link: '/engineering/nginx-reverse-proxy' }
